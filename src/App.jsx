@@ -20,7 +20,7 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <p className="eyebrow">Hello, I'm</p>
-      <h1>Argha Patel</h1>
+      <h1>Priyanshu Manna</h1>
       <p className="intro">Frontend Developer focused on building accessible, responsive React applications.</p>
       <a className="primary-button" href="#contact">Get in touch</a>
     </section>
@@ -67,7 +67,7 @@ function Skills() {
 function Contact() {
   return (
     <Section id="contact" title="Contact">
-      <p>Email: <a href="mailto:argha@example.com">argha@example.com</a></p>
+      <p>Email: <a href="mailto:priyanshu231001102371@technoindiaeducation.com">priyanshu231001102371@technoindiaeducation.com</a></p>
       <p>Phone: <a href="tel:+910000000000">+91 00000 00000</a></p>
       <p>Location: India</p>
     </Section>
@@ -75,7 +75,7 @@ function Contact() {
 }
 
 function Footer() {
-  return <footer>© {new Date().getFullYear()} Argha Patel. Built with React.</footer>
+  return <footer>© {new Date().getFullYear()} Priyanshu Manna. Built with React.</footer>
 }
 
 function App() {
